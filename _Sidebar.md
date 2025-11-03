@@ -1,7 +1,7 @@
 # How to Use Zapier
 
 - [Join the Garden Club of Minneapolis' Team Account on Zapier](How-to-Use-Zapier#Join-the-Garden-Club-of-Minneapolis'-Team-Account-on-Zapier)
-- [Create a Personal Zapier Account to Access the Club's Team Account](How-to-Use-Zapier#Create-a-Personal-Zapier-Account-to-Access-the-Club's-Team-Account)
+- [Create a Personal Zapier Account to Access the Club Team Account](How-to-Use-Zapier#Create-a-Personal-Zapier-Account-to-Access-the-Club-Team-Account)
 - [Open the Zapier Tables Landing Page From the Zapier Navigation Menu](How-to-Use-Zapier#Open-the-Zapier-Tables-Landing-Page-From-the-Zapier-Navigation-Menu)
 - [Zapier Tables](How-to-Use-Zapier#Zapier-Tables)
   - [The Zapier Tables Landing Page](How-to-Use-Zapier#The-Zapier-Tables-Landing-Page)
@@ -13,7 +13,7 @@
     - [The Table View is the Default View](How-to-Use-Zapier#The-Table-View-is-the-Default-View)
     - [Multiple Team Members Can View a Zapier Table at the Same Time](How-to-Use-Zapier#Multiple-Team-Members-Can-View-a-Zapier-Table-at-the-Same-Time)
   - [How to View a Single Record as a Popup](How-to-Use-Zapier#How-to-View-a-Single-Record-as-a-Popup)
-  - [Find (Search For) a Value Within a Zapier Table](How-to-Use-Zapier#Find-(Search-For)-a-Value-Within-a-Zapier-Table)
+  - [Find a Value Within a Zapier Table](How-to-Use-Zapier#Find-a-Value-Within-a-Zapier-Table)
     - [Keyboard Shortcut to Open the Search Field](How-to-Use-Zapier#Keyboard-Shortcut-to-Open-the-Search-Field)
   - [Add a New Row to a Zapier Table](How-to-Use-Zapier#Add-a-New-Row-to-a-Zapier-Table)
   - [Edit a New or Existing Row Within a Zapier Table](How-to-Use-Zapier#Edit-a-New-or-Existing-Row-Within-a-Zapier-Table)
@@ -28,7 +28,7 @@
   - [Save a Filter by Name or Save a Custom View](How-to-Use-Zapier#Save-a-Filter-by-Name-or-Save-a-Custom-View)
   - [Count Table Rows](How-to-Use-Zapier#Count-Table-Rows)
   - [Sum a Count in a Table Column](How-to-Use-Zapier#Sum-a-Count-in-a-Table-Column)
-  - [View (Read) Data From a Zapier Table](How-to-Use-Zapier#View-(Read)-Data-From-a-Zapier-Table)
-    - [There Are Four (4) Ways to View (Read) Data From a Zapier Table](How-to-Use-Zapier#There-Are-Four-(4)-Ways-to-View-(Read)-Data-From-a-Zapier-Table)
+  - [View Data From a Zapier Table](How-to-Use-Zapier#View-Data-From-a-Zapier-Table)
+    - [There Are Four Ways to View Data From a Zapier Table](How-to-Use-Zapier#There-Are-Four-Ways-to-View-Data-From-a-Zapier-Table)
     - [From Google Drive](How-to-Use-Zapier#From-Google-Drive)
  

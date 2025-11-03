@@ -13,7 +13,7 @@ The email invitation will originate from Zapier at <notifications@mail.zapier.co
 
 If you requested team member access to Zapier from a team administrator, accept the invitation to join.
 
-## Create a Personal Zapier Account to Access the Club's Team Account
+## Create a Personal Zapier Account to Access the Club Team Account
 
 [Create a Zapier account using the email address you provided for your account invitation.](https://zapier.com/sign-up)  On login, Zapier will connect you to the club's team account.
 
@@ -98,9 +98,9 @@ When another team member opens the same Zapier Table as you, it's possible that 
 
 ![Open_and_edit_a_Zapier_Table_row_as_a_popup](/assets/images/Open_and_edit_a_table_row_as_a_popup.png)
 
-### Find (Search For) a Value Within a Zapier Table 
+### Find a Value Within a Zapier Table 
 
-Use the built-in search field within a Zapier Table to search for any value within a field.
+Use the built-in search field within a Zapier Table to find a value within any field.
 
 ![Search_for_a_term_in_a_Zapier_Table](/assets/images/Search_for_a_term_in_a_Zapier_Table.png)
 
@@ -227,9 +227,9 @@ Any column with a Number field type (the column accepts whole or decimal numbers
 
 This is a useful feature in Zapier Tables that store event registration data such as the public garden tour, the awards' banquet, and dinner reservations for monthly meetings.
 
-### View (Read) Data From a Zapier Table
+### View Data From a Zapier Table
 
-#### There Are Four (4) Ways to View (Read) Data From a Zapier Table
+#### There Are Four Ways to View Data From a Zapier Table
 1. **Table view from within Zapier Tables:** read the table data from left to right. 
 2. **Select an individual table row (record) and view it as a popup.**
 3. **A custom table view from within Zapier Tables:** select table columns to hide and display only the columns you wish to see.
