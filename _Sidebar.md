@@ -1,4 +1,4 @@
-# How to Use Zapier
+# `How to Use Zapier` - Wiki Navigation Menu
 
 - [Join the Garden Club of Minneapolis' Team Account on Zapier](How-to-Use-Zapier#Join-the-Garden-Club-of-Minneapolis'-Team-Account-on-Zapier)
 - [Create a Personal Zapier Account to Access the Club Team Account](How-to-Use-Zapier#Create-a-Personal-Zapier-Account-to-Access-the-Club-Team-Account)
