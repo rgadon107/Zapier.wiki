@@ -26,7 +26,7 @@
   - [Sort Table Columns Alphabetically](How-to-Use-Zapier#Sort-Table-Columns-Alphabetically)
   - [Filter Columns Within a Zapier Table](How-to-Use-Zapier#Filter-Columns-Within-a-Zapier-Table)
   - [Save a Filter by Name or Save a Custom View](How-to-Use-Zapier#Save-a-Filter-by-Name-or-Save-a-Custom-View)
-  - [Count Table Rows (Records)](How-to-Use-Zapier#Count-Table-Rows-(Records))
+  - [Count Table Rows](How-to-Use-Zapier#Count-Table-Rows)
   - [Sum a Count in a Table Column](How-to-Use-Zapier#Sum-a-Count-in-a-Table-Column)
   - [View (Read) Data From a Zapier Table](How-to-Use-Zapier#View-(Read)-Data-From-a-Zapier-Table)
     - [There Are Four (4) Ways to View (Read) Data From a Zapier Table](How-to-Use-Zapier#There-Are-Four-(4)-Ways-to-View-(Read)-Data-From-a-Zapier-Table)

@@ -206,7 +206,7 @@ The value of _saving a filter by name_ is that once saved, it can be reopened in
 1. **From within the Zapier Table:** Find the 'Main Table' down-down menu located in the top-left corner of the table. Hover your cursor over the label and click to open it. Select any saved view file from within the drop-down menu. 
 2. **From the Zapier Tables landing page:** The names of saved filters are also listed on the 'Tables' landing page along with the names of the Zapier Tables available for view. 
 
-### Count Table Rows (Records)
+### Count Table Rows
 
 There are two (2) ways to count the number of table rows (records) in a Zapier Table.
 
