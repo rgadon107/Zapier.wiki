@@ -10,7 +10,7 @@
   - [Navigate From an Open Zapier Table Back to the Tables Landing Page](How-to-Use-Zapier#Navigate-From-an-Open-Zapier-Table-Back-to-the-Tables-Landing-Page)
   - [Navigate Between Multiple Zapier Tables Open at the Same Time](How-to-Use-Zapier#Navigate-Between-Multiple-Zapier-Tables-Open-at-the-Same-Time)
   - [Table and Record Views Within a Zapier Table](How-to-Use-Zapier#Table-and-Record-Views-Within-a-Zapier-Table)
-    - [The Table View is the Default View](How-to-Use-Zapier#The-Table-View-is-the-Default View)
+    - [The Table View is the Default View](How-to-Use-Zapier#The-Table-View-is-the-Default-View)
     - [Multiple Team Members Can View a Zapier Table at the Same Time](How-to-Use-Zapier#Multiple-Team-Members-Can-View-a-Zapier-Table-at-the-Same-Time)
   - [How to View a Single Record as a Popup](How-to-Use-Zapier#How-to-View-a-Single-Record-as-a-Popup)
   - [Find (Search For) a Value Within a Zapier Table](How-to-Use-Zapier#Find-(Search-For)-a-Value-Within-a-Zapier-Table)
