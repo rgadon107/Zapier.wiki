@@ -35,7 +35,7 @@ Move the cursor over the left sidebar and expose the navigation menu. Select the
 
 ### The Zapier Tables Landing Page
 
-![Zapier Tables landing page](/assets/images/Zapier_Tables_landing_page.png)
+![Zapier_Tables_Landing_Page](/assets/images/Zapier_Tables_landing_page.png)
 
 The Zapier Tables landing page will display all the tables that you are permitted to view by the site administrator. If you don't see a Zapier Table listed on the Tables landing page, ask the administrator to change your permission access.
 
