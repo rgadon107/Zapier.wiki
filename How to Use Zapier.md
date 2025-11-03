@@ -1,4 +1,4 @@
-## Join the Garden Club of Minneapolis' Team Account on Zapier
+## Join the Garden Club of Minneapolis Team Account on Zapier
 
 The Garden Club has a team account with Zapier.  If your club responsibilities involve access to club membership or event registration data stored in Zapier, request an invitation to join the club's Zapier account from an account administrator.
 
@@ -22,6 +22,8 @@ After you log in, scroll your cursor over the black and white icon in the upper 
 ![Login popup indicating organization account](assets/images/Login_popup_indicating_organization_membership.png)
 
 On hover, a popup will open that identifies you as an individual account holder and a member of the club's organization account.
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ## Open the Zapier Tables Landing Page From the Zapier Navigation Menu
 
