@@ -43,6 +43,8 @@ The Zapier Tables landing page will display all the tables that you are permitte
 
 Team members are assigned one of 2 table permissions; *viewer* or *editor*. A *viewer* can view (read) the table but cannot edit it. An *editor* can both view and edit a table.
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 ### Change the Display Order of Zapier Tables on the Landing Page
 
 By default, Zapier Tables names are ordered by numbers (0-9) followed by letters (A-Z). Table file names that begin with a number (e.g. 2025) appear at the top of the landing page before file names that begin with a letter. 
@@ -53,11 +55,15 @@ Sort and find the tables that you plan to open by changing the order of Zapier T
 
 Move your cursor over the 'Name' label at the top of the Tables page and click the label. The directional arrow will change (up / down) on each click. The order of table names will also change based on the direction of the arrow. 
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 ### Open a Zapier Table
 
 ![Zapier_Tables_open_table_from_Tables_landing_page](assets/gifs/Zapier_Tables_open_table_from_Tables_landing_page.gif)
 
 Move your cursor over the name of a Zapier Table and click the table name to open it. The table will open in the same browser tab as the Tables landing page. 
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### Navigate From an Open Zapier Table Back to the Tables Landing Page
 
@@ -67,6 +73,8 @@ Move your cursor over the name of a Zapier Table and click the table name to ope
 
 2) To return to the *Zapier home page*, move your cursor over the house icon in the top left corner of the browser and click. 
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 ### Navigate Between Multiple Zapier Tables Open at the Same Time
 
 ![Zapier_Tables_4_browser_tabs_open_at_once](assets/images/Zapier_Tables_4_browser_tabs_open.png)
@@ -74,6 +82,8 @@ Move your cursor over the name of a Zapier Table and click the table name to ope
 To access two (2) or more Zapier Tables _at the same time_, open each table in a separate browser tab. Select the table you want to view by navigating between tabs.  
 
 In the example above, four (4) tabs are shown side-by-side. From left to right, they include the Zapier Tables landing page (main table navigation) and three (3) membership tables. 
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### Table and Record Views Within a Zapier Table
 
@@ -96,9 +106,13 @@ The image below shows that this same team member (with initials PK) has the tabl
 
 When another team member opens the same Zapier Table as you, it's possible that the table contents could change while you are viewing it. Refresh your browser to confirm that any changes were made. 
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 ### How to View a Single Record as a Popup
 
 ![Open_and_edit_a_Zapier_Table_row_as_a_popup](assets/images/Open_and_edit_a_table_row_as_a_popup.png)
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### Find a Value Within a Zapier Table 
 
@@ -115,11 +129,15 @@ The alternative to clicking on the search field inside a Zapier table is to _ope
 
 Either keyboard command will open the search field in the upper right corner of the table. Try it yourself. Then add a term to search in the search field.
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 ### Add a New Row to a Zapier Table 
 
 ![Add_record_button_at_bottom_of_Zapier_Table](assets/images/Add_record_button_at_bottom_of_Zapier_Table.png)
 
 To add a new row to a Zapier Table, press the 'Add record' button in the bottom-left corner of the table. A new, empty table row will automatically be added to the bottom of the existing table.
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### Edit a New or Existing Row Within a Zapier Table
 
@@ -131,6 +149,8 @@ To add a new row to a Zapier Table, press the 'Add record' button in the bottom-
 
 ![Delete_a_table_row_in_Zapier_Tables](assets/images/Delete_a_table_row_in_Zapier_Tables.png)
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 ### Show or Hide Columns Within a Zapier Table
 
 Table columns and their fields can be hidden or shown by the checkboxes selected in the 'Hidden Fields' popup. This allows one to create a custom view of one or more table records. 
@@ -141,17 +161,23 @@ Table columns and their fields can be hidden or shown by the checkboxes selected
 
 There are two (2) 'Hidden Field' icons visible from the table view; they are located on the left sidebar and the top left table menu. 
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 #### Open and Close the Hidden Fields Popup Menu
 
 ![Open_and_close_the_hide_fields_popup](assets/gifs/Open_and_close_the_hide_fields_popup.gif)
 
 The hidden fields popup menu can be toggled open or closed by clicking on an icon (left sidebar) or label (top left corner of screen).
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 #### Create a Custom View of a Zapier Table Within the Hidden Fields Popup Menu 
 
 The following example shows how to turn off multiple table columns to create a custom table view. Thirteen (13) of the table's 16 columns are hidden, leaving visible only the columns for Last Name, First Name, and Email. This custom view applies only to the current table. 
 
 ![Create_custom_table_view_in_Zapier_Table](assets/gifs/Create_custom_table_view_in_Zapier_Table.gif)
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### Save a Custom Table View by Name
 
@@ -164,6 +190,8 @@ When working again in this Zapier Table, you can quickly find and toggle between
 ![Toggle_between_a_custom_and_default_table_view](assets/gifs/Toggle_between_a_custom_and_default_table_view.gif)
 
 [For more information on custom views, refer to the Zapier documentation page **'Create views in Zapier Tables'** .](https://help.zapier.com/hc/en-us/articles/19097922477453-Create-views-in-Zapier-Tables#h_01H97S16MMDPSTTA4KPPV599Q6)
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### Sort Table Columns Alphabetically
 
@@ -179,6 +207,8 @@ The following GIF demonstrates how to alphabetically sort a column of names in a
 - Look to the right of the column label for the arrow. 
 - A sorted column can be canceled by selecting 'Clear Sort' in the open dialogue box.
 - An unsorted column does not show a directional arrow at the top of the column.
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### Filter Columns Within a Zapier Table
 
@@ -198,6 +228,8 @@ There are two (2) 'Filter' icons visible from the table view. A 'Filter' menu la
 
 - **NOTE:** Filter settings only apply **to the current table view**. If you refresh your browser, the filter _will not persist_. You will have to reset it again. Likewise, if you open a different Zapier Table, the filter set in the first table will not persist and display in the new table. 
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 ### Save a Filter by Name or Save a Custom View
 
 Like hidden fields, filters can also be saved by name. The following steps show how to name and save a filter for later use. 
@@ -207,6 +239,8 @@ Like hidden fields, filters can also be saved by name. The following steps show 
 The value of _saving a filter by name_ is that once saved, it can be reopened in one of two ways: 
 1. **From within the Zapier Table:** Find the 'Main Table' down-down menu located in the top-left corner of the table. Hover your cursor over the label and click to open it. Select any saved view file from within the drop-down menu. 
 2. **From the Zapier Tables landing page:** The names of saved filters are also listed on the 'Tables' landing page along with the names of the Zapier Tables available for view. 
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### Count Table Rows
 
@@ -221,6 +255,8 @@ The following image shows where to look at the bottom of a table for both items 
 
 ![Finding_row_numbers_and_total_number_of_records_in_a_table](assets/images/Finding_row_numbers_and_total_number_of_records_in_a_table.png)
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 ### Sum a Count in a Table Column
 
 Any column with a Number field type (the column accepts whole or decimal numbers) can sum the value of that column (see below).
@@ -228,6 +264,8 @@ Any column with a Number field type (the column accepts whole or decimal numbers
 ![Number_column_can_sum_total](assets/images/Number_column_can_sum_total.png)
 
 This is a useful feature in Zapier Tables that store event registration data such as the public garden tour, the awards' banquet, and dinner reservations for monthly meetings.
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 ### View Data From a Zapier Table
 
@@ -239,6 +277,10 @@ This is a useful feature in Zapier Tables that store event registration data suc
 
 ![Filter_Download_and_Format_Selected_Columns_from_a_Zapier_Table](assets/images/Filter_Download_and_Format_Selected_Columns_from_a_Zapier_Table.png)
 
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
+
 #### From Google Drive
 
 The Membership Committee maintains a Google Drive at the account address 'membershipgcm@gmail.com.' The 'Membership Record Processing' Zap (data processing workflow) sends the names of each renewing and new member to a spreadsheet located at 'GCM Current Membership List' >> 'GCM Current Membership List.'
+
+[⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
