@@ -31,9 +31,9 @@ On hover, a popup will open that identifies you as an individual account holder 
 
 Once you are logged in to the club's Zapier account, move your curser to the left side of the screen to open the navigation panel.
 
-![Open the Zapier Tables landing page from Zapier navigation](assets/gifs/Opening_the_Tables_landing_page_from_Zapier_nav.gif)
+![Open the Zapier Tables landing page from Zapier navigation](assets/gifs/Open_Zapier_landing_page_sidebar_navigation.gif)
 
-Move the cursor over the left sidebar and expose the navigation menu. Select the Tables nav item to open the Tables landing page.
+Move the cursor over the left sidebar and expose the navigation menu. Select `Assets` >> `Folders` >> `{name-of-subfolder}`. There are separate folders for Zapier Tables and Workflows ( also known as 'Zaps' ). Folders contain tables or workflows for membership, dinner registration, annual awards banquet, and public garden tours.
 
 
 ## Zapier Tables
@@ -132,7 +132,7 @@ Use the built-in search field within a Zapier Table to find a value within any f
 ![Search_for_a_term_in_a_Zapier_Table](assets/images/Search_for_a_term_in_a_Zapier_Table.png)
 
 
-**_Keyboard Shortcut to Open the Search Field**_
+**_Keyboard Shortcut to Open the Search Field_**
 
 The alternative to clicking on the search field inside a Zapier table is to _open it from the keyboard_. 
 
@@ -172,7 +172,7 @@ To add a new row to a Zapier Table, press the 'Add record' button in the bottom-
 Table columns and their fields can be hidden or shown by the checkboxes selected in the 'Hidden Fields' popup. This allows one to create a custom view of one or more table records. 
 
 
-#### Locate the Hidden Fields Menu Icons in a Zapier Table
+**_Locate the Hidden Fields Menu Icons in a Zapier Table_**
 
 ![Open_the_hidden_fields_menu_from_the_top_or_side_of_the_table](assets/images/Open_the_hidden_fields_menu_from_the_top_or_side_of_the_table.png)
 
@@ -190,7 +190,7 @@ The hidden fields popup menu can be toggled open or closed by clicking on an ico
 [⬆ Return to top of page.](#Join-the-Garden-Club-of-Minneapolis-Team-Account-on-Zapier)
 
 
-#### Create a Custom View of a Zapier Table Within the Hidden Fields Popup Menu 
+**_Create a Custom View of a Zapier Table Within the Hidden Fields Popup Menu_** 
 
 The following example shows how to turn off multiple table columns to create a custom table view. Thirteen (13) of the table's 16 columns are hidden, leaving visible only the columns for Last Name, First Name, and Email. This custom view applies only to the current table. 
 
@@ -326,21 +326,21 @@ Instead, a custom workflow ( also called a 'Zap' ) is required to copy selected 
 
     ( 3 ) A Zap must be created to perform the copy / paste between the 2 tables. The Zap is configured to target only the source and destination tables from which data will be copied and pasted.
 
-To accomplish item #1 above, 2 columns are activated within the source table:
+To accomplish item #1 above, 2 columns are activated _**within the source table**_:
 
-    TODO: Add a screenshot of the 2 columns from the source table
+![Two_columns_in_membership_table](assets/images/Two_columns_in_membership_table.png)  
 
     ( 1 ) the buttons within the left-most column labeled 'Click this to run a Zap' are activated and connected to the Zap that will run the copy / paste; and 
 
     ( 2 ) a new checkbox column labeled 'Copy me' is added to the immediate right of the column labeled 'Click this to run a Zap'.
 
-At present, there is only one Zap set up to copy / paste data between tables, and there are only 2 tables set up to work with that Zap. The Zap ( workflow ) is called `Copy and Paste Select Table Rows Between Zapier Tables` ( path to Zap: `Assets/Folders/Membership Applidation Form & Payment/Copy and Paste Select Table Rows Between Zapier Tables` ). The tables that work with the Zap are: 
+At present, there is only one Zap set up to copy / paste data between tables, and there are only 2 tables set up to work with that Zap. The Zap ( workflow ) is called `Copy and Paste Select Table Rows Between Zapier Tables` ( path to Zap: `Assets/Folders/Membership Application Tables/Copy and Paste Select Table Rows Between Zapier Tables` ). The tables that work with the Zap are: 
 
-    ( 1 ) `Membership - Member Contact Info - Production` ( source table ); and 
+    ( 1 ) Membership - Member Contact Info - Production ( source table ); and 
 
-    ( 2 ) `Membership - Non-Renewing Members` ( destination table ).
+    ( 2 ) Membership - Non-Renewing Members ( destination table ).
 
-The copy / paste action between the 2 tables occurs in seconds once the 'Copy me' checkboxes are selected, and the 'Submit' button in the source table is clicked.
+The copy / paste action between the 2 tables occurs in seconds once the 'Copy me' checkboxes are selected, **and** the 'Submit' button in the source table is clicked.
 
 If you need to copy / paste data between other tables not listed above, contact [Robert Gadon](gardenguymsp@gmail.com) to discuss the matter. A copy / paste workflow between 2 tables can be set up quickly.  
 
@@ -357,30 +357,24 @@ In January of each new membership year, the Membership Committee can remove the 
 Most of the non-renewing members joined the club within the last 5 years. If they rejoin the club in the future, their name and email address are already stored in our email marketing application, and can be tagged to receive communications directed towards active members. Therefore, there is no compelling reason to maintain the records of non-renewing members beyond the record retention date established in the club bylaws ( May 31 ).
 
 
-### Removing Records of Non-Renewing Members
+### How to Remove Records of Non-Renewing Members
 
 Below are instructions on how to copy / paste the records of non-renewing members, and delete those records from the club's active membership tables.
 
 
 ### For Members in 2025 Who Do Not Renew For 2026
 
-On the Tables landing page, open each of the Zapier Tables in a separate browser tab:
+From either the `Membership Applications Folder` or the `Tables` landing page, open each of the following Zapier Tables in a separate browser tab:
 
-1)  Membership - Member Contact Info - Production
+1)  `Membership - Member Contact Info - Production`
 
-2)  Membership - Non-Renewing Members ( )
+2)  `Membership - Non-Renewing Members`
 
 
 
-**_Filter the source table `Membership - Member Contact Info - Production`_**
+**_Filter The Source Table `Membership - Member Contact Info - Production` By Column_**
 
-`TODO: Add a screenshot of the 'Hide fields / {X} Hidden fields' button.`
-
-Within the source table, inspect the ‘Hide fields / {X} Hidden fields’ button. Hover your cursor over the button, and left click to open the popup.
-
-`TODO: Add a screenshot of the 'Show All / Hide All' popup.`
-
-Select the button labeled ‘Show All’ to display each table column. Each checkbox within the ‘Hide fields’ popup will be checked. Click the ‘Hide all’ button inside the popup to uncheck all the checkboxes. Then check each of the following checkboxes:
+The filter process will begin by limiting the number of columns shown in the table. Those columns are: 
 
 1) Click this to run a Zap;
 
@@ -394,55 +388,41 @@ Select the button labeled ‘Show All’ to display each table column. Each chec
 
 6) Form Submission Date
 
-This will limit the number of columns displayed in the table.
+Follow the steps below to set up the columns in the source table. 
 
-Filter the source table to display the names of members who were added to the table before August 31, 2025.
-
-`TODO: Add a screenshot focused on the 'Filter' button.`
-
-Use the source table `Filter` feature to filter all table rows by `Form Submission Date`.
-
-See:  [Filter Columns Within a Zapier Table](How-to-Use-Zapier#Filter-Columns-Within-a-Zapier-Table)
-
-`TODO: Add a screenshot focused on the filter modal with the selected options.`
-
-The names of all active club members for 2025 were uploaded to Zapier on August 5, 2025. Set the filter to:
-
-‘Form Submission Date’  ‘is before’  ‘September  01 2025’ . The filter will return 37 table rows of data.
-
-Select ‘Apply Filters’ to set the filter. Then hit ‘Return’ to close the Filter popup.
-
-There should be 37 table rows displayed. Thirty-seven club members who were active in 2025 did not renew their membership for 2026.
+![Steps_to_filter_the_source_table_columns_in preparation_for_copy_paste](assets/images/Steps_to_filter_the_source_table_columns_in_preparation_for_copy_paste.png)
 
 
+**_Filter The Source Table By Date_**
 
-**_Select the Rows to Copy in the Source Table_**
+Next, filter the source table to display the names of members who were added to the table _before September 1, 2025_. That was the unofficial start date of the 2026 membership renewal period. You should expect to find 37 table rows of data, with each row added on August 5, 2025 ( the date when the 2025 active membership list was uploaded to Zapier ).
 
-`TODO: Add a screenshot focused on the 'Copy me' column and checked checkbox.`
-
-Check the ‘Copy Me’ checkbox for each of these 37 table rows. These are the table rows that will be copied from the `Membership - Member Contact Info - Production` table to the `Membership - Non-Renewing Members`. Then click one of the 37 `Submit` buttons in the column labeled ‘Click this to run a Zap’.
-
+![Filter_the_source_table_by_form_submission_date](assets/images/Filter_the_source_table_by_form_submission_date.png)
 
 
-**_Run the Copy Feature in the Source Table_**
+**_Select The Rows To Copy In The Source Table_**
 
-Clicking a single ‘Submit’ button will run the copy workflow on every row in which the
-‘Copy Me’ checkbox is checked.
+![Copy_me_checkboxes_checked](assets/images/Copy_me_checkboxes_checked.png)
+
+Check the ‘Copy Me’ checkbox for each of these 37 table rows. These are the table rows that will be copied from `Membership - Member Contact Info - Production` ( source table )  to `Membership - Non-Renewing Members` ( destination table ). 
+
+
+**_Run The Copy Feature In The Source Table_**
+
+Click a single ‘Submit’ button in the column labeled 'Click this to run a Zap'. The Zap will copy every row for which the ‘Copy Me’ checkbox is checked.
 
 Inspect the `Membership - Non-Renewing Members` table. Each of the 37 table rows selected in the `Membership - Member Contact Info - Production` table will be copied into the `Membership - Non-Renewing Members` table.
 
 Inspect the `Membership - Member Contact Info - Production` table again. Observe that each of the checkboxes previously selected in the ‘Copy Me’ column are unchecked.
 
 
-
-**_Delete the Rows of Non-Renewing Members in the Source Table_**
+**_Delete The Rows of Non-Renewing Members In The Source Table_**
 
 The tables rows of the non-renewing members in the source table ( `Membership - Member Contact Info - Production` ) can now be deleted.
 
 See: [Delete a Row Within a Zapier Table](How-to-Use-Zapier#Delete-a-Row-Within-a-Zapier-Table)
 
 After May 31 of the new membership year, delete the records of the prior year's non-renewing members from the destination table ( `Membership - Non-Renewing Members` ) . 
-
 
 
 ### For Members in 2026 ( and any year thereafter ) Who Do Not Renew For The Following Year
@@ -457,6 +437,8 @@ On the Zapier Tables landing page, open each of the tables in a separate browser
 
 4)  `Membership - Member Survey & Attributes - Production`
 
-Follow the instructions above on how to filter, copy, paste and delete the table rows in the copy source table. 
+Follow the instructions above on how to filter, copy, paste, and delete the table rows in the copy source table. The Committee and Survey tables ( tables #3 and #4 above ) now include a 'Form Submission Date' column with which to filter table rows.
 
-Beginning with the 2027 membership year, table row data of non-renewing members must also be deleted from the Committee and Survey tables ( tables #3 and #4 listed above ).
+Beginning with the 2027 membership year, table row data of non-renewing members must also be deleted from the Committee and Survey tables using Zapier's built-in delete rows feature.
+
+See: [Delete a Row Within a Zapier Table](How-to-Use-Zapier#Delete-a-Row-Within-a-Zapier-Table)
