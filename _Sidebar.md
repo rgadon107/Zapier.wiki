@@ -31,4 +31,5 @@
   - [View Data From a Zapier Table](How-to-Use-Zapier#View-Data-From-a-Zapier-Table)
     - [There Are Four Ways to View Data From a Zapier Table](How-to-Use-Zapier#There-Are-Four-Ways-to-View-Data-From-a-Zapier-Table)
     - [From Google Drive](How-to-Use-Zapier#From-Google-Drive)
+  - [Copy / Paste Data from One Table to Another](How-to-Use-Zapier#Copy-Paste-Data-From-One-Zapier-Table-to-Another)
  
