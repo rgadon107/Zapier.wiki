@@ -1,44 +1,44 @@
 # `How to Use Zapier` - Wiki Navigation Menu
 
 - [[Join the Garden Club of Minneapolis Team Account on Zapier|How to Use Zapier#join-the-garden-club-of-minneapolis-team-account-on-zapier]]
-- [Create a Personal Zapier Account to Access the Club Team Account](How to Use Zapier#create-a-personal-zapier-account-to-access-the-club-team-account)
-- [Zapier Tables](How to Use Zapier#zapier-tables)
-  - [Open a Zapier Table From a Folder](How to Use Zapier#open-a-zapier-table-from-a-folder)
-  - [Alternate: Open Zapier Tables From the Tables Landing Page](How to Use Zapier#alternate-open-zapier-tables-from-the-tables-landing-page)
-  - [Change the Display Order of Zapier Tables on the Tables' Landing Page](How to Use Zapier#change-the-display-order-of-zapier-tables-on-the-tables-landing-page)
-  - [Open a Zapier Table](How to Use Zapier#open-a-zapier-table)
-  - [How to Navigate Between Zapier Tables](How to Use Zapier#how-to-navigate-between-zapier-tables)
-  - [Navigate Between Multiple Zapier Tables Open at the Same Time](How to Use Zapier#navigate-between-multiple-zapier-tables-open-at-the-same-time)
-  - [Table and Record Views Within a Zapier Table](How to Use Zapier#table-and-record-views-within-a-zapier-table)
-    - [The Table View is the Default View](How to Use Zapier#the-table-view-is-the-default-view)
-    - [Multiple Team Members Can View a Zapier Table at the Same Time](How to Use Zapier#multiple-team-members-can-view-a-zapier-table-at-the-same-time)
-  - [How to View a Single Record as a Popup](How to Use Zapier#how-to-view-a-single-record-as-a-popup)
-  - [Find a Value Within a Zapier Table](How to Use Zapier#find-a-value-within-a-zapier-table)
-    - [Keyboard Shortcut to Open the Search Field](How to Use Zapier#keyboard-shortcut-to-open-the-search-field)
-  - [Add a New Row to a Zapier Table](How to Use Zapier#add-a-new-row-to-a-zapier-table)
-  - [Edit a New or Existing Row Within a Zapier Table](How to Use Zapier#edit-a-new-or-existing-row-within-a-zapier-table)
-  - [Delete a Row Within a Zapier Table](How to Use Zapier#delete-a-row-within-a-zapier-table)
-  - [Show or Hide Columns Within a Zapier Table](How to Use Zapier#show-or-hide-columns-within-a-zapier-table)
-    - [Locate the Hidden Fields Menu Icons in a Zapier Table](How to Use Zapier#locate-the-hidden-fields-menu-icons-in-a-zapier-table)
-    - [Open and Close the Hidden Fields Popup Menu](How to Use Zapier#open-and-close-the-hidden-fields-popup-menu)
-    - [Create a Custom View of a Zapier Table Within the Hidden Fields Popup Menu](How to Use Zapier#create-a-custom-view-of-a-zapier-table-within-the-hidden-fields-popup-menu)
-  - [Save a Custom Table View by Name](How to Use Zapier#save-a-custom-table-view-by-name)
-  - [Sort Table Columns Alphabetically](How to Use Zapier#sort-table-columns-alphabetically)
-  - [Filter Columns Within a Zapier Table](How to Use Zapier#filter-columns-within-a-zapier-table)
-  - [Save a Filter by Name or Save a Custom View](How to Use Zapier#save-a-filter-by-name-or-save-a-custom-view)
-  - [Count Table Rows](How to Use Zapier#count-table-rows)
-  - [Sum a Count in a Table Column](How to Use Zapier#sum-a-count-in-a-table-column)
-  - [View Data From a Zapier Table](How to Use Zapier#view-data-from-a-zapier-table)
-    - [There Are Four Ways to View Data From a Zapier Table](How to Use Zapier#there-are-four-ways-to-view-data-from-a-zapier-table)
-    - [From Google Drive](How to Use Zapier#from-google-drive)
-- [Copy / Paste Data from One Table to Another](How to Use Zapier#copy-paste-data-from-one-zapier-table-to-another)
-  - [Club Membership Renewal Period and Membership Records Retention](How to Use Zapier#club-membership-renewal-period-and-membership-records-retention)
-- [How to Remove Records of Non-Renewing Members](How to Use Zapier#how-to-remove-records-of-non-renewing-members)
-  - [For Members in 2025 Who Do Not Renew For 2026](How to Use Zapier#for-members-in-2025-who-do-not-renew-For-2026)
-    - [Filter The Source Table By Column](How to Use Zapier#filter-the-source-table-by-column)
-    - [Filter The Source Table By Date](How to Use Zapier#filter-the-source-table-by-date)
-    - [Select The Rows To Copy In The Source Table](How to Use Zapier#select-the-rows-to-copy-in-the-source-table)
-    - [Run The Copy Feature In The Source Table](How to Use Zapier#run-the-copy-feature-in-the-source-table)
-    - [Delete The Rows of Non-Renewing Members In The Source Table](How to Use Zapier#delete-the-rows-of-non-renewing-members-in-the-source-table)
-  - [For Members in 2026 and Beyond Who Do Not Renew The Following Year](How to Use Zapier#for-members-in-2026-and-beyond-who-do-not-renew-the-following-year)
+- [[Create a Personal Zapier Account to Access the Club Team Account|How to Use Zapier#create-a-personal-zapier-account-to-access-the-club-team-account]]
+- [[Zapier Tables|How to Use Zapier#zapier-tables]]
+  - [[Open a Zapier Table From a Folder|How to Use Zapier#open-a-zapier-table-from-a-folder]]
+  - [[Alternate: Open Zapier Tables From the Tables Landing Page|How to Use Zapier#alternate-open-zapier-tables-from-the-tables-landing-page]]
+  - [[Change the Display Order of Zapier Tables on the Tables' Landing Page|How to Use Zapier#change-the-display-order-of-zapier-tables-on-the-tables-landing-page]]
+  - [[Open a Zapier Table|How to Use Zapier#open-a-zapier-table]]
+  - [[How to Navigate Between Zapier Tables|How to Use Zapier#how-to-navigate-between-zapier-tables]]
+  - [[Navigate Between Multiple Zapier Tables Open at the Same Time|How to Use Zapier#navigate-between-multiple-zapier-tables-open-at-the-same-time]]
+  - [[Table and Record Views Within a Zapier Table|How to Use Zapier#table-and-record-views-within-a-zapier-table]]
+    - [[The Table View is the Default View|How to Use Zapier#the-table-view-is-the-default-view]]
+    - [[Multiple Team Members Can View a Zapier Table at the Same Time|How to Use Zapier#multiple-team-members-can-view-a-zapier-table-at-the-same-time]]
+  - [[How to View a Single Record as a Popup|How to Use Zapier#how-to-view-a-single-record-as-a-popup]]
+  - [[Find a Value Within a Zapier Table|How to Use Zapier#find-a-value-within-a-zapier-table]]
+    - [[Keyboard Shortcut to Open the Search Field|How to Use Zapier#keyboard-shortcut-to-open-the-search-field]]
+  - [[Add a New Row to a Zapier Table|How to Use Zapier#add-a-new-row-to-a-zapier-table]]
+  - [[Edit a New or Existing Row Within a Zapier Table|How to Use Zapier#edit-a-new-or-existing-row-within-a-zapier-table]]
+  - [[Delete a Row Within a Zapier Table|How to Use Zapier#delete-a-row-within-a-zapier-table]]
+  - [[Show or Hide Columns Within a Zapier Table|How to Use Zapier#show-or-hide-columns-within-a-zapier-table]]
+    - [[Locate the Hidden Fields Menu Icons in a Zapier Table|How to Use Zapier#locate-the-hidden-fields-menu-icons-in-a-zapier-table]]
+    - [[Open and Close the Hidden Fields Popup Menu|How to Use Zapier#open-and-close-the-hidden-fields-popup-menu]]
+    - [[Create a Custom View of a Zapier Table Within the Hidden Fields Popup Menu|How to Use Zapier#create-a-custom-view-of-a-zapier-table-within-the-hidden-fields-popup-menu]]
+  - [[Save a Custom Table View by Name|How to Use Zapier#save-a-custom-table-view-by-name]]
+  - [[Sort Table Columns Alphabetically|How to Use Zapier#sort-table-columns-alphabetically]]
+  - [[Filter Columns Within a Zapier Table|How to Use Zapier#filter-columns-within-a-zapier-table]]
+  - [[Save a Filter by Name or Save a Custom View|How to Use Zapier#save-a-filter-by-name-or-save-a-custom-view]]
+  - [[Count Table Rows|How to Use Zapier#count-table-rows]]
+  - [[Sum a Count in a Table Column|How to Use Zapier#sum-a-count-in-a-table-column]]
+  - [[View Data From a Zapier Table|How to Use Zapier#view-data-from-a-zapier-table]]
+    - [[There Are Four Ways to View Data From a Zapier Table|How to Use Zapier#there-are-four-ways-to-view-data-from-a-zapier-table]]
+    - [[From Google Drive|How to Use Zapier#from-google-drive]]
+- [[Copy / Paste Data from One Table to Another|How to Use Zapier#copy-paste-data-from-one-zapier-table-to-another]]
+  - [[Club Membership Renewal Period and Membership Records Retention|How to Use Zapier#club-membership-renewal-period-and-membership-records-retention]]
+- [[How to Remove Records of Non-Renewing Members|How to Use Zapier#how-to-remove-records-of-non-renewing-members]]
+  - [[For Members in 2025 Who Do Not Renew For 2026|How to Use Zapier#for-members-in-2025-who-do-not-renew-For-2026]]
+    - [[Filter The Source Table By Column|How to Use Zapier#filter-the-source-table-by-column]]
+    - [[Filter The Source Table By Date|How to Use Zapier#filter-the-source-table-by-date]]
+    - [[Select The Rows To Copy In The Source Table|How to Use Zapier#select-the-rows-to-copy-in-the-source-table]]
+    - [[Run The Copy Feature In The Source Table|How to Use Zapier#run-the-copy-feature-in-the-source-table]]
+    - [[Delete The Rows of Non-Renewing Members In The Source Table|How to Use Zapier#delete-the-rows-of-non-renewing-members-in-the-source-table]]
+  - [[For Members in 2026 and Beyond Who Do Not Renew The Following Year|How to Use Zapier#for-members-in-2026-and-beyond-who-do-not-renew-the-following-year]]
  
