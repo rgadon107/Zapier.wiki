@@ -31,7 +31,7 @@
   - [[View Data From a Zapier Table|How to Use Zapier#view-data-from-a-zapier-table]]
     - [[There Are Four Ways to View Data From a Zapier Table|How to Use Zapier#there-are-four-ways-to-view-data-from-a-zapier-table]]
     - [[From Google Drive|How to Use Zapier#from-google-drive]]
-- [[Copy / Paste Data from One Table to Another|How to Use Zapier#copy-paste-data-from-one-zapier-table-to-another]]
+- [[Copy / Paste Data from One Zapier Table to Another|How-to-Use-Zapier#copy--paste-data-from-one-zapier-table-to-another]]
   - [[Club Membership Renewal Period and Membership Records Retention|How to Use Zapier#club-membership-renewal-period-and-membership-records-retention]]
 - [[How to Remove Records of Non-Renewing Members|How to Use Zapier#how-to-remove-records-of-non-renewing-members]]
   - [[For Members in 2025 Who Do Not Renew For 2026|How to Use Zapier#for-members-in-2025-who-do-not-renew-For-2026]]
